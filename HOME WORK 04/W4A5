@@ -1,6 +1,0 @@
-n = list(map(int, input().split()))
-for i in n:
-    if i == 42:
-        print( "I've found the meaning of life!")
-    else:
-        print("It's a joke!")
